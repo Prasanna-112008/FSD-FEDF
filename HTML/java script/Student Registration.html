@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STUDENT REGISTRATION FORM</title>
+</head>
+<body>
+    <h2>STUDENT REGISTRATION FORM</h2>
+    <form onsubmit = "return validateForm();">
+        Username:<br/>
+        <input type="text" id="username" />
+        <p id = "userError" class = "error"></p>
+        Password:<br/>
+        <input type="password" id="password" />
+        <p id = "passError" class = "error"></p>
+        Email:<br/>
+        <input type="text" id="email" />
+        <p id = "emailError" class = "error"></p>
+        <button type="submit">Register</button>
+    </form>
+    <p id = "result"></p>
+    <script src="email.js"></script>
+    
+</body>
+</html>
